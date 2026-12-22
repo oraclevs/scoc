@@ -6,3 +6,6 @@
 # internal-only, never public
 /SCOC_HANDOFF.md
 __pycache__/
+
+# Local workspace self-link
+/scoc
