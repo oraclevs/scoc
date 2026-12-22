@@ -53,4 +53,4 @@ The differential runner is manifest-driven. You can also check one canonical par
 python3 compatibility/diff.py --parser df
 ```
 
-See `SCOC_HANDOFF.md` for the parser-by-parser verification status.
+See [the parser catalog](docs/SCOC_PARSER_CATALOG.md) for parser status and [manual smoke tests](docs/SCOC_MANUAL_SMOKE_TESTS.md) for commands requiring a local tool.
