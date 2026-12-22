@@ -1,0 +1,67 @@
+# SCOC Manual Smoke Tests
+
+Generated checklist. Run only commands available on the current host.
+
+- [ ] `uname` — verify a representative local `uname` output through `from uname`
+- [ ] `df` — verify a representative local `df` output through `from df`
+- [ ] `ps` — verify a representative local `ps` output through `from ps`
+- [ ] `ls` — verify a representative local `ls` output through `from ls`
+- [ ] `ping` — verify a representative local `ping` output through `from ping`
+- [ ] `git-log` — verify a representative local `git-log` output through `from git-log`
+- [ ] `docker ps | from docker-ps`
+- [ ] `docker images | from docker-images`
+- [ ] `docker stats --no-stream | from docker-stats`
+- [ ] `docker-network-ls` — capture the documented default human-readable command output and pipe it to `from docker-network-ls`
+- [ ] `docker-volume-ls` — capture the documented default human-readable command output and pipe it to `from docker-volume-ls`
+- [ ] `docker-system-df` — capture the documented default human-readable command output and pipe it to `from docker-system-df`
+- [ ] `docker-info` — capture the documented default human-readable command output and pipe it to `from docker-info`
+- [ ] `docker-context-ls` — capture the documented default human-readable command output and pipe it to `from docker-context-ls`
+- [ ] `docker-compose-ps` — capture the documented default human-readable command output and pipe it to `from docker-compose-ps`
+- [ ] `docker-compose-ls` — capture the documented default human-readable command output and pipe it to `from docker-compose-ls`
+- [ ] `docker-compose-images` — capture the documented default human-readable command output and pipe it to `from docker-compose-images`
+- [ ] `kubectl get pods -A -o wide | from kubectl-get`
+- [ ] `kubectl top pods -A | from kubectl-top`
+- [ ] `kubectl-events` — capture the documented default human-readable command output and pipe it to `from kubectl-events`
+- [ ] `kubectl-contexts` — capture the documented default human-readable command output and pipe it to `from kubectl-contexts`
+- [ ] `kubectl-api-resources` — capture the documented default human-readable command output and pipe it to `from kubectl-api-resources`
+- [ ] `helm list -A | from helm-list`
+- [ ] `helm-history` — capture the documented default human-readable command output and pipe it to `from helm-history`
+- [ ] `helm-status` — capture the documented default human-readable command output and pipe it to `from helm-status`
+- [ ] `git status --short | from git-status`
+- [ ] `git branch -vv | from git-branch`
+- [ ] `git-remote` — capture the documented default human-readable command output and pipe it to `from git-remote`
+- [ ] `git-tag` — capture the documented default human-readable command output and pipe it to `from git-tag`
+- [ ] `git-stash` — capture the documented default human-readable command output and pipe it to `from git-stash`
+- [ ] `git-worktree` — capture the documented default human-readable command output and pipe it to `from git-worktree`
+- [ ] `git-submodule` — capture the documented default human-readable command output and pipe it to `from git-submodule`
+- [ ] `gh pr list | from gh-pr-list`
+- [ ] `gh-issue-list` — capture the documented default human-readable command output and pipe it to `from gh-issue-list`
+- [ ] `gh-run-list` — capture the documented default human-readable command output and pipe it to `from gh-run-list`
+- [ ] `cargo tree | from cargo-tree`
+- [ ] `cargo-install-list` — capture the documented default human-readable command output and pipe it to `from cargo-install-list`
+- [ ] `rustup toolchain list | from rustup-toolchains`
+- [ ] `rustup-targets` — capture the documented default human-readable command output and pipe it to `from rustup-targets`
+- [ ] `rustc --version --verbose | from rustc-version`
+- [ ] `pip freeze | from pip-freeze`
+- [ ] `pip check | from pip-check`
+- [ ] `npm run | from npm-run`
+- [ ] `npm ls | from npm-ls`
+- [ ] `npm-outdated` — capture the documented default human-readable command output and pipe it to `from npm-outdated`
+- [ ] `pnpm-list` — capture the documented default human-readable command output and pipe it to `from pnpm-list`
+- [ ] `pnpm-outdated` — capture the documented default human-readable command output and pipe it to `from pnpm-outdated`
+- [ ] `yarn-list` — capture the documented default human-readable command output and pipe it to `from yarn-list`
+- [ ] `java -version 2>&1 | from java-version`
+- [ ] `gradle-tasks` — capture the documented default human-readable command output and pipe it to `from gradle-tasks`
+- [ ] `gradle-dependencies` — capture the documented default human-readable command output and pipe it to `from gradle-dependencies`
+- [ ] `maven-dependency-tree` — capture the documented default human-readable command output and pipe it to `from maven-dependency-tree`
+- [ ] `go version | from go-version`
+- [ ] `go env | from go-env`
+- [ ] `go-mod-graph` — capture the documented default human-readable command output and pipe it to `from go-mod-graph`
+- [ ] `flutter doctor -v | from flutter-doctor`
+- [ ] `flutter devices | from flutter-devices`
+- [ ] `flutter-emulators` — capture the documented default human-readable command output and pipe it to `from flutter-emulators`
+- [ ] `dart-pub-deps` — capture the documented default human-readable command output and pipe it to `from dart-pub-deps`
+- [ ] `dart-pub-outdated` — capture the documented default human-readable command output and pipe it to `from dart-pub-outdated`
+- [ ] `terraform state list | from terraform-state-list`
+- [ ] `terraform-providers` — capture the documented default human-readable command output and pipe it to `from terraform-providers`
+- [ ] `terraform workspace list | from terraform-workspace-list`
